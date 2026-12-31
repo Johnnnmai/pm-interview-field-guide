@@ -2,7 +2,7 @@
 
 What to learn and in what order, based on skill demand from 895 PM job descriptions and real hiring data across FAANG, growth-stage, and Series A companies.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured deep-dive with 200+ real interview examples, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 
 ## Core Skills

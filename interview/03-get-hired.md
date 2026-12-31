@@ -49,7 +49,7 @@ From 50+ PM interviews at top companies: [^fonzi-ai-50-interviews]
 
 The 90/10 rule: 90% of interview success comes from prior career decisions - university, internships, companies, relationships. Only 10% is application strategy, networking, and negotiation [^sundeep-teki]
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 
 ## Portfolio Strategy

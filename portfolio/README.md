@@ -128,7 +128,7 @@ From interviews and hiring manager observations:
 - Record a Loom video walking through your product thinking for take-home case studies.
 - Published writing as signal. Some companies review your public analysis as an alternative to traditional case interviews. A Meta PM candidate credited product teardown posts on Substack for getting pushed to the top of the pile.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 Project ideas that impress in interviews:
 
@@ -187,7 +187,7 @@ The write-up should: describe the product clearly, explain what specific problem
 
 Not too long and not too short. AI-generated analyses are obvious and mix useful insights with filler. Write it yourself or heavily edit what the AI produces.
 
-For more on structuring PM portfolio write-ups that pass the hiring manager's 5-minute scan, including real examples and anti-patterns from 50+ interview debriefs, see [The 0 to 1 PM Interview Playbook](https://valenx.org/books/pm).
+For more on structuring PM portfolio write-ups that pass the hiring manager's 5-minute scan, including real examples and anti-patterns from 50+ interview debriefs, see [The 0 to 1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 
 ## Original Analysis vs Course Templates

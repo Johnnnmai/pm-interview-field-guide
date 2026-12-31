@@ -49,4 +49,4 @@ You can already join a product team by contributing technical analysis and gradu
 
 You can close the technical side that many PMs struggle with. Scoping features accurately, understanding API limitations, debugging data discrepancies, having informed architecture conversations - these are skills that non-technical PMs often lack. Engineering teams trust you faster because you speak their language.
 
-For a structured approach to PM interviews including technical product sense questions, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured approach to PM interviews including technical product sense questions, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).

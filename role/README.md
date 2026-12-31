@@ -2,7 +2,7 @@
 
 Analysis of what product managers actually do, based on 895 job descriptions from builtin.com (January 2026).
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 ## Contents
 

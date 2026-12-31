@@ -39,7 +39,7 @@ This is the list of resources I used while researching content for the [PM Inter
 
 ## Interview Question Collections
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 - [Exponent: 100+ PM Interview Questions](https://www.tryexponent.com/questions/product-management) - product sense, execution, strategy, behavioral
 - [Product Alliance: PM Interview Questions by Company](https://www.productalliance.com/questions) - Google, Meta, Amazon, Apple, Netflix
@@ -143,7 +143,7 @@ For a structured deep-dive with 200+ real interview examples, check out [The 0 t
 
 ## Books
 
-For PM interview prep specifically, I compiled 200+ real questions and frameworks from my experience as an Amazon AI/Robotics Lead PM into [The 0 to 1 PM Interview Playbook](https://valenx.org/books/pm).
+For PM interview prep specifically, I compiled 200+ real questions and frameworks from my experience as an Amazon AI/Robotics Lead PM into [The 0 to 1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 - [Marty Cagan: Inspired (Wiley, 2nd ed. 2018)](https://www.svpg.com/inspired-how-to-create-tech-products-customers-love/) - the definitive PM book, product discovery, cross-functional teams
 - [Marty Cagan: Empowered (Wiley, 2020)](https://www.svpg.com/empowered-ordinary-people-extraordinary-products/) - building empowered product teams, leadership for PMs
