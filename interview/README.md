@@ -10,7 +10,7 @@ Data sources used for these documents:
 - 20 youtube videos ([articles](data/sources/articles.md))
 - 700+ urls across 100+ domains ([all links](data/sources/all-links.md))
 
-For a structured walkthrough of every round type with 200+ real examples, see [The 0→1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured walkthrough of every round type with 200+ real examples, see [The 0→1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 Sections:
 

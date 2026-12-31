@@ -48,7 +48,7 @@ Data scientists who can only run analyses, only build dashboards, and don't go b
 
 But if you add product sense and communication skills, you will be fine. Full-stack data scientists who can translate analysis into product decisions have never had problems finding work and likely never will. Whatever they are called - data scientist, product analyst, product manager - they can bridge data and product decisions and adapt quickly.
 
-For a structured approach to PM interviews with 200+ real examples across analytics-heavy roles, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured approach to PM interviews with 200+ real examples across analytics-heavy roles, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 
 ## Your Advantage

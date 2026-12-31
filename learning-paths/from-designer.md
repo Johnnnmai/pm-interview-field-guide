@@ -54,4 +54,4 @@ You understand users at a level most PMs never reach. When a PM says "users want
 
 You also bring visual communication skills - you can sketch solutions in meetings while others are still writing bullet points. This combination of user depth and visual thinking is rare and valuable, especially at companies where design quality is a competitive advantage.
 
-For a structured approach to PM interviews that includes product design rounds, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured approach to PM interviews that includes product design rounds, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).

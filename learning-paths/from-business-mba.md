@@ -45,7 +45,7 @@ Realistically, you can become a productive PM in three to four months with a str
 5. Practice agile execution - join a team or volunteer project using Scrum, write user stories, run sprints
 6. Build technical literacy - learn how APIs work, basic system architecture, database concepts
 
-For a structured approach with 200+ real PM interview examples from FAANG and growth-stage companies, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured approach with 200+ real PM interview examples from FAANG and growth-stage companies, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 
 ## Timeline

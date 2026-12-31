@@ -7,10 +7,9 @@
 </p>
 
 > 🗂️ **Free ($0):** [PM Interview Framework Cards, 11 frameworks on quick-reference cards](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=pm-interview-field-guide). Leave the price at $0 and enter your email; the cards open in your browser right away. You may get a few follow-up emails and can unsubscribe any time.
->
-> 📥 **Free by email, no checkout:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=pm-interview-field-guide). Instant download, one confirm email, unsubscribe anytime.
 
-<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=pm-interview-field-guide">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drill packs:</strong> <a href="https://valenx.org/go/pass-y?utm_source=github&utm_campaign=pm-interview-field-guide&utm_content=readme">Valenx Pass</a>, $79/yr, a new drill pack every Monday, cancel anytime.</p>
+
+<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=pm-interview-field-guide">Check your interview answer</a> &nbsp;|&nbsp; <strong>Answer templates:</strong> <a href="https://sirjohnnymai.gumroad.com/l/yzpqvc?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=pm-interview-field-guide">PM/TPM Interview Structure Templates</a>, $24</p>
 
 <p align="center">
   <a href="https://github.com/Johnnnmai/pm-interview-field-guide/stargazers"><img src="https://img.shields.io/github/stars/Johnnnmai/pm-interview-field-guide?style=social" alt="GitHub Stars"></a>
@@ -35,15 +34,15 @@ Everything here is based on real data: 2,445 actual job descriptions, real inter
 
 This repo exists to become the go-to resource for product management careers - role analysis, interview questions, career transition paths, portfolio strategy, and curated resources. All in one place. All backed by data.
 
-Star this repo to keep an eye on updates. Visit [valenx.org](https://valenx.org/?utm_source=github&utm_medium=readme&utm_content=pm-interview-field-guide_L34) for more PM career resources.
+Star this repo to keep an eye on updates. Interview guides and free cheat sheets are on [our Gumroad page](https://sirjohnnymai.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=pm-interview-field-guide).
 
 ---
 
 ### 📘 Sponsored by
 
-[The 0→1 PM Interview Playbook](https://valenx.org/books/pm?utm_source=github&utm_medium=readme&utm_content=pm-interview-field-guide_L40) - Frameworks for Product Sense, Strategy, and Cross-Functional Leadership Interviews. Built from 200+ real PM interview loops at Google, Amazon, Meta, Apple.
+[The 0→1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3) - Frameworks for Product Sense, Strategy, and Cross-Functional Leadership Interviews. Built from 200+ real PM interview loops at Google, Amazon, Meta, Apple.
 
-<a href="https://valenx.org/books/pm?utm_source=github&utm_medium=readme&utm_content=pm-interview-field-guide_L42"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0GWWJQ2S3"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
+<a href="https://www.amazon.com/dp/B0GWWJQ2S3"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0GWWJQ2S3"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
 
 ---
 
@@ -195,7 +194,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <a href="https://valenx.org/books/pm?utm_source=github&utm_medium=readme&utm_content=pm-interview-field-guide_L194">📘 The 0→1 PM Interview Playbook</a>
+  <a href="https://www.amazon.com/dp/B0GWWJQ2S3">📘 The 0→1 PM Interview Playbook</a>
   <br/><br/>
   If this helped, <a href="https://github.com/Johnnnmai/pm-interview-field-guide/stargazers">leave a ⭐</a>
 </p>

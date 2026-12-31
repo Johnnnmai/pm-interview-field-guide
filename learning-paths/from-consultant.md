@@ -87,7 +87,7 @@ From consulting, you can transition to product strategy roles first and then mov
 6. Join a product team in a strategy or associate PM role
 7. Build execution skills through shipping real features
 
-For a structured approach to PM interviews with 200+ real examples, check out [The 0->1 PM Interview Playbook](https://valenx.org/books/pm).
+For a structured approach to PM interviews with 200+ real examples, check out [The 0->1 PM Interview Playbook](https://www.amazon.com/dp/B0GWWJQ2S3).
 
 ## Timeline
 
